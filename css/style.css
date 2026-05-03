@@ -1,0 +1,129 @@
+.hero-header {
+    background-image: url("../images/header.jpg");
+    background-size: cover;
+    background-position: center;
+    height: 450px;
+
+    display: flex;
+    align-items: flex-start;   /* move content higher */
+    justify-content: flex-start; /* move to the left */
+
+    padding-left: 120px;  /* distance from left */
+    padding-top: 120px;   /* distance from top */
+
+    position: relative;
+}
+
+.hero-header::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+}
+
+.hero-content {
+    position: relative;
+    color: white;
+    text-align: left;
+}
+
+.hero-content h1 {
+    font-size: 85px;  /* MUCH bigger */
+    margin-bottom: 25px;
+}
+
+.nav-links a {
+    margin-right: 30px;
+    font-size: 22px;
+}
+
+body {
+    font-family: Arial;
+    color: white;
+    text-align: center;
+    background-image: url("../images/background.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    
+}
+
+.game {
+    display: flex;
+    align-items: center;
+    background-color: rgba(0,0,0,0.7);
+    margin: 20px auto;
+    padding: 15px;
+    width: 600px;
+    border-radius: 10px;
+    color: white;
+}
+
+.game-img {
+    width: 150px;
+    height: 200px;
+    object-fit: cover;
+    margin-right: 20px;
+    border-radius: 8px;
+}
+
+.game-info {
+    text-align: left;
+}
+
+.rentbtn {
+    padding: 8px 15px;
+    background-color: #4CAF50;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.rentbtn:hover {
+    background-color: #45a049;
+}
+
+.rented {
+    color: orange;
+    font-weight: bold;
+}
+
+.cyberpunk {
+    background-image: url("../images/cyberpunk2077.jpg");
+}
+
+.doom {
+    background-image: url("../images/doometernal.jpg");
+}
+
+.fifa {
+    background-image: url("../images/fifa25.jpg");
+}
+
+.gta5 {
+    background-image: url("../images/thewitcher3.jpg");
+}
+
+.witcher {
+    background-image: url("../images/thewitcher3.jpg");
+}
+
+.rentbtn {
+    display: inline-block;
+    padding: 8px 15px;
+    background-color: #4CAF50;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.rentbtn:hover {
+    background-color: #45a049;
+}
+
+.rented {
+    color: orange;
+    font-weight: bold;
+}
